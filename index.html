@@ -3,483 +3,656 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rutina Florencia - PROGRAMA DE ENTRENAMIENTO</title>
+    <title>Rutina Florencia - Bloque 2 (Semanas 9 a 16)</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         body {
-            background-color: #000;
-            color: #fff;
-            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+            color: #f3f4f6;
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         }
         .text-gold { color: #facc15; }
         .bg-gold { background-color: #facc15; }
         .border-gold { border-color: #facc15; }
-        .card-bg { background-color: #0b0b0b; border: 1px solid #222; }
-        .tab-active { border-color: #facc15; color: #facc15; background-color: rgba(250, 204, 21, 0.05); }
-        .tab-inactive { border-color: transparent; color: #777; }
-        .day-active { background-color: #facc15; color: #000; font-weight: bold; }
-        .day-inactive { background-color: #111; color: #aaa; border: 1px solid #333; }
+        .card-bg { background-color: #0d0d0e; border: 1px solid #222226; }
+        .tab-active { border-color: #facc15; color: #facc15; background-color: rgba(250, 204, 21, 0.08); }
+        .tab-inactive { border-color: transparent; color: #71717a; background-color: rgba(24, 24, 27, 0.4); }
+        .tab-inactive:hover { color: #a1a1aa; background-color: rgba(39, 39, 42, 0.6); }
+        .day-active { background-color: #facc15; color: #000; font-weight: 800; shadow: 0 0 10px rgba(250, 204, 21, 0.3); }
+        .day-inactive { background-color: #18181b; color: #a1a1aa; border: 1px solid #27272a; }
+        .day-inactive:hover { background-color: #27272a; color: #fff; }
         table { width: 100%; border-collapse: collapse; }
-        th { text-align: left; color: #666; font-size: 0.7rem; text-transform: uppercase; padding: 10px 6px; border-bottom: 1px solid #222; }
-        td { padding: 12px 6px; border-bottom: 1px solid #1a1a1a; font-size: 0.85rem; }
-        .exercise-name { font-weight: bold; color: #eee; }
-        .tag-superset { font-size: 0.65rem; padding: 2px 6px; border-radius: 4px; font-weight: bold; background-color: #2a1b00; color: #ffb800; border: 1px solid rgba(250, 204, 21, 0.2); }
-        .tag-core { font-size: 0.65rem; padding: 2px 6px; border-radius: 4px; font-weight: bold; background-color: #0d2a1d; color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); }
-        .checkbox-custom:checked + label { text-decoration: line-through; color: #555; }
+        th { text-align: left; color: #71717a; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 12px 8px; border-bottom: 1px solid #27272a; }
+        td { padding: 14px 8px; border-bottom: 1px solid #18181b; font-size: 0.85rem; }
+        .exercise-name { font-weight: 700; color: #f4f4f5; }
+        .tag-superset { font-size: 0.65rem; padding: 2px 6px; border-radius: 4px; font-weight: 700; background-color: #2a1b00; color: #ffb800; border: 1px solid rgba(250, 204, 21, 0.25); }
+        .tag-core { font-size: 0.65rem; padding: 2px 6px; border-radius: 4px; font-weight: 700; background-color: #0d2a1d; color: #10b981; border: 1px solid rgba(16, 185, 129, 0.25); }
+        .tag-deload { font-size: 0.65rem; padding: 2px 6px; border-radius: 4px; font-weight: 700; background-color: #1e1b4b; color: #818cf8; border: 1px solid rgba(99, 102, 241, 0.25); }
+        .checkbox-custom:checked + label { text-decoration: line-through; color: #52525b; }
     </style>
 </head>
-<body class="p-4 md:p-8">
-    <div class="max-w-4xl mx-auto">
-        <!-- Encabezado -->
-        <header class="mb-8 border-b border-zinc-900 pb-6">
-            <div class="flex justify-between items-start">
+<body class="p-4 md:p-8 min-h-screen">
+    <div class="max-w-5xl mx-auto">
+        <!-- Encabezado Principal -->
+        <header class="mb-8 border-b border-zinc-800 pb-6">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                 <div>
-                    <p class="text-gold font-bold text-xs tracking-widest mb-1">JUNIO - JULIO 2026</p>
-                    <h1 class="text-4xl font-black italic tracking-tighter mb-2">PROGRAMA <br> <span class="text-gold">DE ENTRENAMIENTO</span></h1>
-                    <p class="text-gray-400 text-xs">ALUMNA: FLORENCIA • 8 SEMANAS / 2 DÍAS SEMANALES • MÁX. 50 MIN. POR SESIÓN</p>
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="bg-yellow-500/10 text-gold text-[10px] font-bold px-2.5 py-0.5 rounded border border-yellow-500/20 uppercase tracking-widest">
+                            PERIODO DE HIPERTROFIA Y CAPACIDAD METABÓLICA
+                        </span>
+                        <span class="bg-emerald-500/10 text-emerald-400 text-[10px] font-bold px-2.5 py-0.5 rounded border border-emerald-500/20 uppercase tracking-widest">
+                            SEMANAS 9 A 16
+                        </span>
+                    </div>
+                    <h1 class="text-3xl md:text-4xl font-black italic tracking-tight text-white uppercase">
+                        BLOQUE 2: <span class="text-gold">PROTECCIÓN Y VOLUMEN</span>
+                    </h1>
+                    <p class="text-zinc-400 text-xs mt-1">
+                        ALUMNA: <strong class="text-zinc-200">FLORENCIA</strong> • FRECUENCIA: 2 DÍAS/SEMANA • MÁX. 50 MIN. POR SESIÓN
+                    </p>
                 </div>
-                <div class="bg-zinc-900 border border-zinc-800 text-right px-4 py-2 rounded-lg text-xs">
-                    <span class="text-gray-400 block">Frecuencia</span>
-                    <strong class="text-gold">2 días / semana</strong>
+                <div class="bg-zinc-900/80 border border-zinc-800 p-3 rounded-lg text-right min-w-[180px] w-full md:w-auto">
+                    <span class="text-zinc-500 text-[10px] uppercase font-semibold block">Rango de Carga Prescrito</span>
+                    <strong class="text-gold text-sm font-bold block">70% – 80% 1RM</strong>
+                    <span class="text-emerald-400 text-[10px] font-medium block">RPE 7-8 (2-3 RIR) • Sin Fallo</span>
                 </div>
             </div>
         </header>
 
-        <!-- Filtro Dinámico de Fases -->
+        <!-- Resumen Fisiológico y Base Científica Accordion/Toggle -->
+        <div class="mb-8 card-bg rounded-xl p-5 border-l-4 border-gold">
+            <div class="flex justify-between items-center cursor-pointer" onclick="toggleSciencePanel()">
+                <div class="flex items-center gap-2">
+                    <span class="text-xl">🧪</span>
+                    <h2 class="text-sm font-bold text-white uppercase tracking-wider">Fundamentación Fisiológica & Adaptaciones del Bloque 2</h2>
+                </div>
+                <button id="science-toggle-btn" class="text-gold text-xs bg-zinc-900 border border-zinc-700 px-3 py-1 rounded hover:bg-zinc-800 transition-all">
+                    Ver Detalles Científicos ▼
+                </button>
+            </div>
+            
+            <div id="science-panel" class="hidden mt-4 pt-4 border-t border-zinc-800/80 grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-zinc-950/60 p-3.5 rounded-lg border border-zinc-900">
+                    <h3 class="text-gold font-bold text-xs mb-1.5 flex items-center gap-1.5">
+                        <span>🧬</span> Biomecánica Miotendinosa y Henneman
+                    </h3>
+                    <p class="text-zinc-400 text-[11px] leading-relaxed">
+                        Se limita el esfuerzo a <strong>RPE 7-8 (2-3 RIR)</strong> para respetar la tasa de remodelación lenta del tejido conectivo avascular frente al músculo. Las cargas del 70-80% 1RM acumuladas en 8-10 reps reclutan unidades motoras de alto umbral (tipo IIa/IIx) sin generar cizallamiento articular ni inflamación periostal.
+                    </p>
+                </div>
+
+                <div class="bg-zinc-950/60 p-3.5 rounded-lg border border-zinc-900">
+                    <h3 class="text-emerald-400 font-bold text-xs mb-1.5 flex items-center gap-1.5">
+                        <span>⚡</span> Translocación de GLUT4 y Sensibilidad a Insulina
+                    </h3>
+                    <p class="text-zinc-400 text-[11px] leading-relaxed">
+                        La depleción de glucógeno por volumen alto activa la vía <strong>AMPK / Ca²⁺</strong>, induciendo translocación de vesículas GLUT4 independiente de insulina por hasta 24h. Estudios confirman aumentos de hasta <strong>+85% en Sensibilidad a la Insulina (SI)</strong> con persistencia de 15 días post-entrenamiento.
+                    </p>
+                </div>
+
+                <!-- Tabla de Indicadores Fisiológicos -->
+                <div class="md:col-span-2 mt-2 bg-zinc-950/80 p-3 rounded-lg border border-zinc-800/80 overflow-x-auto">
+                    <span class="text-[10px] text-zinc-400 font-bold uppercase tracking-wider block mb-2">Respuesta Fisiológica al Protocolo de Alto Volumen (S9-S16)</span>
+                    <table class="text-[11px]">
+                        <thead>
+                            <tr class="text-zinc-500 border-b border-zinc-800">
+                                <th class="py-1">Indicador Fisiológico</th>
+                                <th class="py-1">Respuesta al Protocolo</th>
+                                <th class="py-1">Implicación Adaptativa</th>
+                                <th class="py-1 text-right">Referencia</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-zinc-900 text-zinc-300">
+                            <tr>
+                                <td class="py-2 font-semibold text-gold">Translocación GLUT4</td>
+                                <td>Aumento densidad en membrana</td>
+                                <td>Captación de glucosa independiente de insulina (24h)</td>
+                                <td class="text-right text-zinc-500 italic">Gentil et al.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 font-semibold text-emerald-400">Sensibilidad a Insulina (SI)</td>
+                                <td>Incremento de hasta +85%</td>
+                                <td>Optimización del perfil metabólico e intraparenquimatoso</td>
+                                <td class="text-right text-zinc-500 italic">Houmard et al.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 font-semibold text-blue-400">Glucemia en Ayunas</td>
+                                <td>Disminución pronunciada 24h</td>
+                                <td>Control glucémico superior mediante series múltiples</td>
+                                <td class="text-right text-zinc-500 italic">ResearchGate</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 font-semibold text-purple-400">Retención Post-Entreno</td>
+                                <td>Mantenimiento SI por 15 días</td>
+                                <td>Preservación de adaptaciones por biogénesis mitocondrial</td>
+                                <td class="text-right text-zinc-500 italic">Bajpeyi et al.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Filtro Dinámico de Fases (Semanas 9 a 16) -->
         <div class="mb-6">
-            <span class="text-xs text-gray-500 block mb-2 uppercase font-semibold tracking-wider">Selecciona la Fase del Programa:</span>
+            <div class="flex justify-between items-center mb-2">
+                <span class="text-xs text-zinc-400 uppercase font-bold tracking-wider">Seleccionar Etapa de Entrenamiento (Bloque 2):</span>
+                <span id="phase-badge" class="text-[10px] font-bold px-2 py-0.5 rounded bg-yellow-500/20 text-gold border border-yellow-500/30">
+                    FASE A: VOLUMEN BASE
+                </span>
+            </div>
+            
             <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
-                <button onclick="changePhase(1)" id="btn-phase-1" class="tab-active py-3 px-2 border-b-2 text-xs font-bold rounded-t-md transition-all text-center">
-                    <span class="block text-[9px] text-gray-500">Semanas 1-2</span>
-                    🟩 Fase 1: Adaptación
+                <button onclick="changePhase(1)" id="btn-phase-1" class="tab-active py-3 px-2 border-b-2 text-xs font-bold rounded-t-lg transition-all text-center flex flex-col items-center justify-center">
+                    <span class="block text-[9px] text-zinc-400 mb-0.5">Semanas 9, 10, 11</span>
+                    <span class="flex items-center gap-1">🟨 Fase A: Vol. Base</span>
                 </button>
-                <button onclick="changePhase(2)" id="btn-phase-2" class="tab-inactive py-3 px-2 border-b-2 text-xs font-bold rounded-t-md transition-all text-center">
-                    <span class="block text-[9px] text-gray-500">Semanas 3-4</span>
-                    🟨 Fase 2: Volumen
+                <button onclick="changePhase(2)" id="btn-phase-2" class="tab-inactive py-3 px-2 border-b-2 text-xs font-bold rounded-t-lg transition-all text-center flex flex-col items-center justify-center">
+                    <span class="block text-[9px] text-zinc-400 mb-0.5">Semana 12</span>
+                    <span class="flex items-center gap-1">🟩 Descarga Activa A</span>
                 </button>
-                <button onclick="changePhase(3)" id="btn-phase-3" class="tab-inactive py-3 px-2 border-b-2 text-xs font-bold rounded-t-md transition-all text-center">
-                    <span class="block text-[9px] text-gray-500">Semanas 5-6</span>
-                    🟧 Fase 3: Intensidad
+                <button onclick="changePhase(3)" id="btn-phase-3" class="tab-inactive py-3 px-2 border-b-2 text-xs font-bold rounded-t-lg transition-all text-center flex flex-col items-center justify-center">
+                    <span class="block text-[9px] text-zinc-400 mb-0.5">Semanas 13, 14, 15</span>
+                    <span class="flex items-center gap-1">🟧 Fase B: +1 Serie Acc.</span>
                 </button>
-                <button onclick="changePhase(4)" id="btn-phase-4" class="tab-inactive py-3 px-2 border-b-2 text-xs font-bold rounded-t-md transition-all text-center">
-                    <span class="block text-[9px] text-gray-500">Semanas 7-8</span>
-                    🟥 Fase 4: Densidad
+                <button onclick="changePhase(4)" id="btn-phase-4" class="tab-inactive py-3 px-2 border-b-2 text-xs font-bold rounded-t-lg transition-all text-center flex flex-col items-center justify-center">
+                    <span class="block text-[9px] text-zinc-400 mb-0.5">Semana 16</span>
+                    <span class="flex items-center gap-1">🟦 Descarga Activa B</span>
                 </button>
             </div>
         </div>
 
-        <!-- Estrategia e Información de la Fase Activa -->
-        <div class="card-bg p-4 mb-8 rounded-lg border-l-4 border-gold transition-all" id="phase-strategy-box">
-            <h2 class="text-gold font-bold text-xs tracking-wider uppercase mb-1" id="phase-strategy-title">Fase 1: Adaptación y Técnica (Semanas 1 y 2)</h2>
-            <p class="text-gray-400 text-[11px] mb-2" id="phase-strategy-desc">Objetivo: Activar la masa muscular, mejorar la sensibilidad a la insulina y dominar patrones de movimiento sin fatiga excesiva.</p>
-            <div class="flex flex-wrap gap-4 text-xs">
-                <div><span class="text-gold font-bold">Esfuerzo:</span> <span id="phase-rpe">RPE 7-8</span></div>
-                <div><span class="text-gold font-bold">Descanso entre Bloques:</span> <span>60-90 segundos tras superserie</span></div>
+        <!-- Estrategia e Información Programática de la Fase -->
+        <div class="card-bg p-4 mb-8 rounded-xl border-l-4 border-gold transition-all" id="phase-strategy-box">
+            <div class="flex flex-col md:flex-row justify-between md:items-center gap-2 mb-2">
+                <h2 class="text-gold font-bold text-sm tracking-wide uppercase flex items-center gap-2" id="phase-strategy-title">
+                    Fase A: Consolidation de Volumen Base (Semanas 9, 10 y 11)
+                </h2>
+                <div class="text-[11px] font-semibold text-zinc-400 bg-zinc-900 px-3 py-1 rounded border border-zinc-800" id="phase-intensity-tag">
+                    Intensidad: 70% – 80% 1RM
+                </div>
+            </div>
+            <p class="text-zinc-300 text-xs mb-3 leading-relaxed" id="phase-strategy-desc">
+                Enfoque primordial en la acumulación metabólica y consolidación del tonelaje mediante los movimientos principales. Cargas estrictas al 70-80% 1RM con RPE 7-8 sin rozar el fallo concéntrico para resguardar tendones.
+            </p>
+            <div class="flex flex-wrap gap-4 text-xs pt-2 border-t border-zinc-900/80">
+                <div><span class="text-gold font-bold">Rango Reps:</span> <span id="phase-reps" class="text-zinc-200">8 - 10 reps</span></div>
+                <div><span class="text-gold font-bold">Esfuerzo Prescrito:</span> <span id="phase-rpe" class="text-zinc-200">RPE 7 - 8 (2 - 3 RIR)</span></div>
+                <div><span class="text-gold font-bold">Ajuste Accesorio:</span> <span id="phase-volume-adj" class="text-zinc-200">Volumen Base Estándar (3 series)</span></div>
             </div>
         </div>
 
-        <!-- Calentamiento -->
+        <!-- Calentamiento Específico -->
         <section class="mb-8">
             <h2 class="flex items-center text-xs font-bold uppercase tracking-wider mb-3 text-zinc-400">
-                <span class="bg-blue-500 w-2.5 h-2.5 rounded-full mr-2"></span> Calentamiento Específico (5 Minutos)
+                <span class="bg-blue-500 w-2.5 h-2.5 rounded-full mr-2 shadow-[0_0_8px_rgba(59,130,246,0.5)]"></span> Calentamiento & Preparación Articular (5 Minutos)
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3" id="warmup-container">
-                <!-- Se inyecta dinámicamente según el día -->
+                <!-- Se llena dinámicamente con JS -->
             </div>
         </section>
 
-        <!-- Bloque Principal -->
+        <!-- Bloque Principal de Entrenamiento -->
         <section class="mb-8">
-            <div class="flex justify-between items-center mb-4">
+            <div class="flex flex-col sm:flex-row justify-between sm:items-center gap-3 mb-4">
                 <h2 class="flex items-center text-xs font-bold uppercase tracking-wider text-zinc-400">
-                    <span class="bg-gold w-2.5 h-2.5 rounded-full mr-2"></span> Bloque Principal (45 Minutos)
+                    <span class="bg-gold w-2.5 h-2.5 rounded-full mr-2 shadow-[0_0_8px_rgba(250,204,21,0.5)]"></span> Bloque Principal de Rutina (45 Minutos)
                 </h2>
                 <!-- Selector de Día -->
-                <div class="flex gap-1">
-                    <button onclick="changeDay(1)" id="btn-day-1" class="day-active px-3 py-1 text-xs rounded transition-all">DÍA 1</button>
-                    <button onclick="changeDay(2)" id="btn-day-2" class="day-inactive px-3 py-1 text-xs rounded transition-all">DÍA 2</button>
+                <div class="flex gap-1.5 self-start sm:self-auto">
+                    <button onclick="changeDay(1)" id="btn-day-1" class="day-active px-4 py-1.5 text-xs rounded-lg transition-all flex items-center gap-1.5">
+                        <span>🏋️‍♀️</span> DÍA 1
+                    </button>
+                    <button onclick="changeDay(2)" id="btn-day-2" class="day-inactive px-4 py-1.5 text-xs rounded-lg transition-all flex items-center gap-1.5">
+                        <span>🤸‍♀️</span> DÍA 2
+                    </button>
                 </div>
             </div>
 
             <!-- Subtítulo del Día Activo -->
-            <div class="border-l-2 border-gold pl-3 mb-4">
-                <h3 class="text-sm font-black tracking-tight" id="day-title">DÍA 1 – Cuerpo Completo A</h3>
-                <p class="text-[10px] text-gray-400" id="day-subtitle">Enfoque: Rodilla Dominante, Tracción Vertical, Cadera Dominante y Core.</p>
+            <div class="border-l-2 border-gold pl-3 mb-4 py-1 bg-gradient-to-r from-yellow-500/5 to-transparent">
+                <h3 class="text-sm font-black tracking-tight text-white uppercase" id="day-title">DÍA 1 – Cuerpo Completo A</h3>
+                <p class="text-[11px] text-zinc-400" id="day-subtitle">Rodilla Dominante + Tracción Vertical y Cadera Dominante + Empuje Horizontal</p>
             </div>
 
             <!-- Tabla de Rutina Principal -->
-            <div class="card-bg rounded-lg overflow-hidden mb-6">
+            <div class="card-bg rounded-xl overflow-hidden mb-6 shadow-xl">
                 <div class="overflow-x-auto">
                     <table>
                         <thead>
-                            <tr>
+                            <tr class="bg-zinc-950/80">
                                 <th class="w-12 text-center">Bloque</th>
-                                <th class="w-2/5">Ejercicio / Alternativas</th>
+                                <th class="w-2/5">Ejercicio / Alternativas Asistidas</th>
                                 <th class="w-1/5">Series x Reps</th>
-                                <th class="w-1/6">Esfuerzo / Tempo</th>
-                                <th>Técnica / Notas Clave</th>
+                                <th class="w-1/6">Esfuerzo / Carga</th>
+                                <th>Estructura / Notas Clave</th>
                             </tr>
                         </thead>
-                        <tbody id="exercises-body">
-                            <!-- Los ejercicios se inyectarán dinámicamente -->
+                        <tbody id="exercises-body" class="divide-y divide-zinc-900">
+                            <!-- Se carga con JS -->
                         </tbody>
                     </table>
                 </div>
             </div>
         </section>
 
-        <!-- Finisher / Vuelta a la calma -->
+        <!-- Vuelta a la Calma / Finisher -->
         <section class="mb-8" id="finisher-section">
             <h2 class="flex items-center text-xs font-bold uppercase tracking-wider mb-3 text-zinc-400">
-                <span class="bg-green-500 w-2.5 h-2.5 rounded-full mr-2"></span> Vuelta a la Calma y Recuperación
+                <span class="bg-emerald-500 w-2.5 h-2.5 rounded-full mr-2 shadow-[0_0_8px_rgba(16,185,129,0.5)]"></span> Vuelta a la Calma y Remodelación Tisular
             </h2>
-            <div class="card-bg p-4 rounded-lg border-t border-green-500/30">
+            <div class="card-bg p-4 rounded-xl border-t border-emerald-500/30">
                 <div class="flex flex-col md:flex-row md:justify-between md:items-center gap-4">
                     <div>
-                        <h4 class="text-xs font-bold text-white mb-1" id="finisher-title">Descompresión Espinal y Estiramiento</h4>
-                        <p class="text-[11px] text-gray-400" id="finisher-desc">Cuelgue pasivo en barra de dominadas si está disponible para relajar la columna, estiramiento de psoas y cadena posterior.</p>
+                        <h4 class="text-xs font-bold text-white mb-1" id="finisher-title">Descompresión Espinal y Restauración Sinovial</h4>
+                        <p class="text-[11px] text-zinc-400 leading-relaxed" id="finisher-desc">
+                            Cuelgue pasivo en barra asistida para descompresión intervertebral + estiramientos dinámicos de psoas e isquiotibiales.
+                        </p>
                     </div>
-                    <div class="bg-zinc-900 border border-zinc-800 text-center px-4 py-2 rounded text-xs min-w-[120px]">
-                        <span class="text-green-400 font-bold block">Tiempo</span>
-                        <span id="finisher-duration">5 minutos</span>
+                    <div class="bg-zinc-950 border border-zinc-800 text-center px-4 py-2 rounded-lg text-xs min-w-[130px]">
+                        <span class="text-emerald-400 font-bold block">Duración</span>
+                        <span id="finisher-duration" class="text-zinc-200">5 Minutos</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Consejos de Éxito Florencia -->
+        <!-- Consejos de Éxito Florencia - Bloque 2 -->
         <section class="mb-8 grid grid-cols-1 md:grid-cols-3 gap-4">
-            <div class="bg-zinc-950 border border-zinc-900 p-3 rounded-lg text-xs">
-                <h4 class="text-gold font-bold mb-1">🕊️ Paz Mental ante Todo</h4>
-                <p class="text-gray-400 text-[10px]">Si un día no deseas cargar barra en el rack, usa Prensa o Hack Bascular. El estímulo en piernas es fantástico y reduce fatiga mental.</p>
+            <div class="bg-zinc-950/80 border border-zinc-900 p-4 rounded-xl text-xs">
+                <h4 class="text-gold font-bold mb-1.5 flex items-center gap-1.5">
+                    <span>🛡️</span> Cero Fallo Concéntrico
+                </h4>
+                <p class="text-zinc-400 text-[11px] leading-relaxed">
+                    Mantén siempre 2 a 3 repeticiones en recámara (RIR 2-3). Evitar el colapso preserva las inserciones miotendinosas y la señalización anabólica limpia.
+                </p>
             </div>
-            <div class="bg-zinc-950 border border-zinc-900 p-3 rounded-lg text-xs">
-                <h4 class="text-gold font-bold mb-1">⚡ Entrena con Margen</h4>
-                <p class="text-gray-400 text-[10px]">No busques fallar en cada serie. Quédate a 1-2 repeticiones del límite. Conservará tu sistema nervioso y mantendrá tu adherencia.</p>
+            <div class="bg-zinc-950/80 border border-zinc-900 p-4 rounded-xl text-xs">
+                <h4 class="text-gold font-bold mb-1.5 flex items-center gap-1.5">
+                    <span>🔄</span> Progresión Accesoria (S13-S15)
+                </h4>
+                <p class="text-zinc-400 text-[11px] leading-relaxed">
+                    En la Fase B no aumentes excesivamente el peso en la barra; la sobrecarga se logra agregando 1 serie extra a los ejercicios periféricos.
+                </p>
             </div>
-            <div class="bg-zinc-950 border border-zinc-900 p-3 rounded-lg text-xs">
-                <h4 class="text-gold font-bold mb-1">🧉 Consistencia</h4>
-                <p class="text-gray-400 text-[10px]">Son solo 100 minutos semanales totales. ¡Prioriza mantener la constancia en vez de buscar el entrenamiento perfecto!</p>
+            <div class="bg-zinc-950/80 border border-zinc-900 p-4 rounded-xl text-xs">
+                <h4 class="text-gold font-bold mb-1.5 flex items-center gap-1.5">
+                    <span>🌿</span> Respetar Descargas (S12 y S16)
+                </h4>
+                <p class="text-zinc-400 text-[11px] leading-relaxed">
+                    Las semanas de descarga reducen un 50% el volumen para reordenar las fibras de colágeno tendinosas y permitir la supercompensación metabólica.
+                </p>
             </div>
         </section>
 
-        <!-- Pie de página con advertencia de salud adaptada -->
-        <footer class="text-[10px] text-gray-500 border-t border-zinc-900 pt-4">
-            <p><span class="text-gold font-bold">NOTA CLAVE DE SEGURIDAD:</span> Florencia, prioriza siempre una técnica impecable. Si experimentas cualquier molestia en la zona lumbar o articulaciones, utiliza las alternativas asistidas en máquina provistas en la tabla. La combinación de déficit calórico moderado, consumo de proteínas y esta rutina de fuerza es la clave de tu éxito.</p>
+        <!-- Pie de página -->
+        <footer class="text-[10px] text-zinc-500 border-t border-zinc-900 pt-4 mb-6 leading-relaxed">
+            <p><span class="text-gold font-bold">NOTA CLAVE DE SEGURIDAD Y SALUD METABÓLICA:</span> Florencia, este Bloque 2 está diseñado para maximizar la captación de glucosa intramuscular y potenciar la sensibilidad a la insulina sin sobrecargar las articulaciones. Si experimentas molestia o rigidez en inserciones tendinosas, recurre de inmediato a las alternativas asistidas en máquinas o poleas prescritas.</p>
         </footer>
     </div>
 
-    <!-- Lógica de control de estados en JavaScript -->
     <script>
         // Variables globales del estado
-        let activePhase = 1;
-        let activeDay = 1;
+        let activePhase = 1; // 1: Fase A (S9-S11), 2: Descarga A (S12), 3: Fase B (S13-S15), 4: Descarga B (S16)
+        let activeDay = 1;   // 1: Día 1, 2: Día 2
 
-        // Base de Datos de Rutinas por Fase y Día
+        // Base de Datos Completa del Bloque 2 (Semanas 9 a 16)
         const routineData = {
-            1: { // Fase 1
+            1: { // Fase A (Semanas 9, 10, 11) - Volumen Base
+                badge: "FASE A: VOLUMEN BASE (S9-S11)",
+                badgeColor: "bg-yellow-500/20 text-gold border-yellow-500/30",
                 strategy: {
-                    title: "Fase 1: Adaptación y Técnica (Semanas 1 y 2)",
-                    desc: "Activar la masa muscular, mejorar la sensibilidad a la insulina y dominar los patrones de movimiento sin acumular fatiga excesiva.",
-                    rpe: "RPE 7-8 (2 repeticiones en reserva al terminar cada serie)"
+                    title: "Fase A: Consolidación de Volumen Base (Semanas 9, 10 y 11)",
+                    desc: "Semanas de acumulación lineal. Los ejercicios principales se mantienen strictly en 70-80% 1RM y RPE 7-8. Aumento progresivo de carga semana a semana (S9: 70-75% | S10: 75-78% | S11: 78-80%) manteniendo 8-10 repeticiones.",
+                    intensity: "Intensidad: 70% – 80% 1RM",
+                    reps: "8 - 10 repeticiones",
+                    rpe: "RPE 7 - 8 (2 - 3 RIR)",
+                    volumeAdj: "Volumen Base Estándar (3 Series por ejercicio)"
                 },
                 days: {
                     1: {
-                        title: "DÍA 1 – Cuerpo Completo A",
+                        title: "DÍA 1 – Cuerpo Completo A (Bloque 2)",
                         subtitle: "Rodilla Dominante + Tracción Vertical y Cadera Dominante + Empuje Horizontal",
                         warmup: [
-                            { name: "Movilidad Articular Suave", desc: "Movilidad dinámica general de cadera, tobillos, hombros y columna." },
-                            { name: "Cardio de Activación", desc: "2 minutos de bicicleta fija a intensidad moderada para entrar en calor." }
+                            { name: "Movilidad Articular Dinámica", desc: "Rotaciones de cadera, movilidad de tobillo y apertura torácica." },
+                            { name: "Activación Cardio-Metabólica", desc: "3 minutos de bicicleta fija a ritmo ligero para fluidez sinovial." }
                         ],
                         exercises: [
-                            { block: "A1", name: "Sentadilla en rack o Hack bascular", notes: "Alternativas viables: Prensa 45°.", sets: "3 x 12", effort: "RPE 7-8", label: "Rodilla Dominante" },
-                            { block: "A2", name: "Jalón dorsal en polea alta (Dorsalera)", notes: "Alternativas: Remo suspendido en TRX.", sets: "3 x 12", effort: "RPE 7-8", label: "Tracción Vertical", isSuperset: true },
-                            { block: "B1", name: "Hip thrust en máquina", notes: "Excelente activación de glúteos. Alternativas: Puente con mancuerna pesada.", sets: "3 x 12", effort: "RPE 7", label: "Cadera Dominante" },
-                            { block: "B2", name: "Press de banca plano con mancuernas", notes: "Alternativas: Press inclinado en máquina Smith.", sets: "3 x 12", effort: "RPE 7-8", label: "Empuje Horizontal", isSuperset: true },
-                            { block: "C1", name: "Plancha abdominal clásica", notes: "Mantener core firme sin curvar la espalda baja.", sets: "3 x 25-30\"", effort: "Core estable", label: "Estabilización" },
-                            { block: "C2", name: "Pallof Press con banda elástica", notes: "Ejercicio antirrotación. 10 repeticiones controladas por lado.", sets: "3 x 10 p/l", effort: "Core estable", label: "Core", isSuperset: true }
+                            { block: "A1", name: "Sentadilla en Rack o Hack Bascular", notes: "Alternativas asistidas: Prensa 45° a rango cómodo.", sets: "3 x 8-10", effort: "70-80% 1RM (RPE 7-8)", label: "Rodilla Dominante", tagType: "core" },
+                            { block: "A2", name: "Jalón Dorsal en Polea Alta (Dorsalera)", notes: "Alternativas: Remo suspendido en TRX o Polea con agarre neutro.", sets: "3 x 8-10", effort: "70-80% 1RM (RPE 7-8)", label: "Tracción Vertical", isSuperset: true, tagType: "core" },
+                            { block: "B1", name: "Hip Thrust en Máquina o Barra", notes: "Alineación de pelvis sin hiperextender lumbar. Alt: Puente de glúteo.", sets: "3 x 8-10", effort: "70-80% 1RM (RPE 7-8)", label: "Cadera Dominante", tagType: "core" },
+                            { block: "B2", name: "Press de Banca Plano con Mancuernas", notes: "Bajada guiada de 2 seg. Alt: Press Inclinado en Máquina Smith.", sets: "3 x 8-10", effort: "70-80% 1RM (RPE 7-8)", label: "Empuje Horizontal", isSuperset: true, tagType: "core" },
+                            { block: "C1", name: "Plancha Abdominal con Peso o Elevación de Piernas", notes: "Tensión activa de core y glúteos sin curvar columna baja.", sets: "3 x 35-45\"", effort: "RPE 7-8", label: "Core Estabilización", tagType: "core" },
+                            { block: "C2", name: "Pallof Press en Polea o Banda", notes: "Antirrotación estricta. 10 repeticiones impecables por lado.", sets: "3 x 10 p/l", effort: "Control Técnico", label: "Core Anti-rotación", isSuperset: true, tagType: "core" }
                         ],
                         finisher: {
-                            title: "Descompresión y Flexibilidad",
-                            desc: "Colgarse relajadamente de una barra si es posible para descomprimir la columna. Estiramiento dinámico pasivo de psoas e isquiotibiales.",
-                            duration: "5 min"
+                            title: "Descompresión y Recuperación Activa GLUT4",
+                            desc: "Cuelgue pasivo de barra (30 seg x 2) para liberar discos lumbares + estiramiento suave de psoas ilíaco.",
+                            duration: "5 Minutos"
                         }
                     },
                     2: {
-                        title: "DÍA 2 – Cuerpo Completo B",
+                        title: "DÍA 2 – Cuerpo Completo B (Bloque 2)",
                         subtitle: "Cadera Dominante + Empuje Vertical y Rodilla Dominante + Tracción Horizontal",
                         warmup: [
-                            { name: "Movilidad Dinámica Completa", desc: "Rotaciones de tronco, flexión lateral y movilidad activa de cadera." },
-                            { name: "Cardio Ligero", desc: "2 minutos de salto a la soga muy suave o bicicleta fija." }
+                            { name: "Movilidad Escapular y Lumbar", desc: "Gato-camello, bisagra de cadera ligera y círculos de hombros." },
+                            { name: "Cardio de Entrada en Calor", desc: "3 minutos de elíptica o soga muy suave." }
                         ],
                         exercises: [
-                            { block: "A1", name: "Peso muerto rumano con mancuernas", notes: "Alternativas: Camilla de isquios tumbada o en polea baja.", sets: "3 x 10", effort: "RPE 7", label: "Cadera Dominante" },
-                            { block: "A2", name: "Press militar con mancuernas sentada", notes: "Alternativas: Elevaciones laterales con mancuernas de pie.", sets: "3 x 10", effort: "RPE 8", label: "Empuje Vertical", isSuperset: true },
-                            { block: "B1", name: "Sentadilla Goblet con mancuerna o Corebag", notes: "Alternativas: Sillón de extensiones de cuádriceps.", sets: "3 x 12", effort: "RPE 7-8", label: "Rodilla Dominante" },
-                            { block: "B2", name: "Remo en polea baja con agarre cerrado", notes: "Alternativas: Remo con mancuernas boca abajo en banco inclinado.", sets: "3 x 12", effort: "RPE 8", label: "Tracción Horizontal", isSuperset: true },
-                            { block: "C1", name: "Curl de bíceps con mancuernas", notes: "Controlar la bajada sin balancear.", sets: "3 x 12", effort: "RPE 8", label: "Trabajo Brazos" },
-                            { block: "C2", name: "Fondos en banco para tríceps", notes: "Mantener la espalda pegada al banco.", sets: "3 x 12", effort: "RPE 8", label: "Postura", isSuperset: true }
+                            { block: "A1", name: "Peso Muerto Rumano con Mancuernas o Barra", notes: "Sanción neutra de columna. Alt: Camilla de isquiotibiales.", sets: "3 x 8-10", effort: "70-80% 1RM (RPE 7-8)", label: "Cadera Dominante", tagType: "core" },
+                            { block: "A2", name: "Press Militar con Mancuernas Sentada", notes: "Respaldo a 80°. Alt: Elevaciones laterales con mancuerna.", sets: "3 x 8-10", effort: "70-80% 1RM (RPE 7-8)", label: "Empuje Vertical", isSuperset: true, tagType: "core" },
+                            { block: "B1", name: "Sentadilla Goblet con Mancuernero Pesado", notes: "Alt: Sillón de extensiones de cuádriceps en máquina.", sets: "3 x 8-10", effort: "70-80% 1RM (RPE 7-8)", label: "Rodilla Dominante", tagType: "core" },
+                            { block: "B2", name: "Remo en Polea Baja con Agarre Estrecho", notes: "Llevar agarre hacia ombligo juntando escápulas. Alt: Remo banco.", sets: "3 x 8-10", effort: "70-80% 1RM (RPE 7-8)", label: "Tracción Horizontal", isSuperset: true, tagType: "core" },
+                            { block: "C1", name: "Superserie Brazo: Curl Bíceps + Fondos Banco", notes: "Trabajo accesorio periférico. Control en la fase negativa.", sets: "3 x 10-12 c/u", effort: "RPE 8", label: "Accesorio Brazos", tagType: "core" },
+                            { block: "C2", name: "Farmer's Walk (Paseo del Granjero)", notes: "Mancuernas o Kettlebells firmes a los lados. Caminar erguida.", sets: "3 x 40 metros", effort: "Estabilidad Total", label: "Grip & Core", isSuperset: false, tagType: "core" }
                         ],
                         finisher: {
-                            title: "Descompresión Lumbar Estricta",
-                            desc: "Relajar el cuerpo colgado de la barra. Estiramientos suaves enfocados en el psoas ilíaco.",
-                            duration: "5 min"
+                            title: "Remodelación Miotendinosa y Flexibilidad",
+                            desc: "Estiramiento dinámico de cuádriceps, pectorales y descompresión suave de columna.",
+                            duration: "5 Minutos"
                         }
                     }
                 }
             },
-            2: { // Fase 2
+            2: { // Descarga Activa A (Semana 12)
+                badge: "DESCARGA ACTIVA A (SEMANA 12)",
+                badgeColor: "bg-indigo-500/20 text-indigo-400 border-indigo-500/30",
                 strategy: {
-                    title: "Fase 2: Progresión de Volumen (Semanas 3 y 4)",
-                    desc: "Incrementar la densidad de entrenamiento para favorecer el consumo de glucosa muscular y mejorar los niveles de energía diaria. Subimos a 4 series y aumentamos carga un 5-10%.",
-                    rpe: "RPE 8 (Técnica muy sólida con cargas moderadamente pesadas)"
+                    title: "Microciclo de Descarga Activa A (Semana 12)",
+                    desc: "Reducción estratégica del 40-50% del volumen total de series. La intensidad desciende al 60-65% 1RM con RPE 5-6 (4-5 RIR). Objetivo: Disipar la fatiga del sistema nervioso central y reacondicionar las inserciones tendinosas.",
+                    intensity: "Intensidad Reducida: 60% – 65% 1RM",
+                    reps: "8 - 10 repeticiones suave",
+                    rpe: "RPE 5 - 6 (4 - 5 RIR)",
+                    volumeAdj: "Reducción 40−50% de series (2 Series por ejercicio)"
                 },
                 days: {
                     1: {
-                        title: "DÍA 1 – Cuerpo Completo A",
-                        subtitle: "Subimos volumen: 4 series en los bloques multiarticulares principales.",
+                        title: "DÍA 1 – Cuerpo Completo A (Descarga S12)",
+                        subtitle: "Mantenimiento del patrón de movimiento con mínima fatiga acumulada.",
                         warmup: [
-                            { name: "Movilidad Articular Focalizada", desc: "Foco en apertura de caderas y rango de movimiento de tobillos." },
-                            { name: "Activación Metabólica", desc: "2-3 minutos de bicicleta progresiva." }
+                            { name: "Movilidad Articular Suave", desc: "Movilidad dinámica general sin peso." },
+                            { name: "Cardio Ligero", desc: "2 minutos de bicicleta muy suave." }
                         ],
                         exercises: [
-                            { block: "A1", name: "Sentadilla en Rack (o Prensa 45)", notes: "Controlar la profundidad con espalda neutra.", sets: "4 x 10-12", effort: "RPE 8", label: "Rodilla Dominante" },
-                            { block: "A2", name: "Jalón dorsal en polea alta (o Remo TRX)", notes: "Conexión mente-músculo en el dorsal.", sets: "4 x 12", effort: "RPE 8", label: "Tracción Vertical", isSuperset: true },
-                            { block: "B1", name: "Hip thrust en máquina (o Camilla de isquios)", notes: "Empujar con talones.", sets: "4 x 12", effort: "RPE 8", label: "Cadera Dominante" },
-                            { block: "B2", name: "Press de banca con mancuernas (o Press Smith)", notes: "Rango amplio y controlado.", sets: "4 x 10-12", effort: "RPE 8", label: "Empuje Horizontal", isSuperset: true },
-                            { block: "C1", name: "Plancha abdominal", notes: "Mantener tensión activa en glúteos y core.", sets: "3 x 40\"", effort: "Isométrico", label: "Core" },
-                            { block: "C2", name: "Pallof Press con banda", notes: "Sostener 1 segundo en la extensión.", sets: "3 x 12 p/l", effort: "Antirrotación", label: "Core", isSuperset: true }
+                            { block: "A1", name: "Sentadilla en Rack o Prensa 45°", notes: "Carga liviana al 60% 1RM. Centrarse en la fluidez.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Rodilla", tagType: "del" },
+                            { block: "A2", name: "Jalón Dorsal en Polea Alta", notes: "Ejecución pausada sintiendo la espalda.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Dorsal", isSuperset: true, tagType: "del" },
+                            { block: "B1", name: "Hip Thrust en Máquina", notes: "Activación suave de glúteos sin llegar al ardor.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Glúteo", tagType: "del" },
+                            { block: "B2", name: "Press Plano con Mancuernas", notes: "Peso ligero y rango cómodo.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Pecho", isSuperset: true, tagType: "del" },
+                            { block: "C1", name: "Plancha Abdominal Estándar", notes: "Sostener sin fatiga extrema.", sets: "2 x 25-30\"", effort: "RPE 5", label: "Core Suave", tagType: "del" },
+                            { block: "C2", name: "Pallof Press con Banda", notes: "8 reps sin tensión alta.", sets: "2 x 8 p/l", effort: "Control Suave", label: "Core Suave", isSuperset: true, tagType: "del" }
                         ],
                         finisher: {
-                            title: "Estiramiento y Respiración",
-                            desc: "Vuelta a la calma, posturas de yoga (gato-camello) para liberar tensión lumbar.",
-                            duration: "5 min"
+                            title: "Descompresión Prolongada",
+                            desc: "Cuelgue pasivo suave y movilidad de caderas para favorecer la circulación.",
+                            duration: "5 Minutos"
                         }
                     },
                     2: {
-                        title: "DÍA 2 – Cuerpo Completo B",
-                        subtitle: "Aumento progresivo de carga en ejercicios de empuje y tracción horizontal.",
+                        title: "DÍA 2 – Cuerpo Completo B (Descarga S12)",
+                        subtitle: "Liberación de tensión muscular y reacondicionamiento tendinoso.",
                         warmup: [
-                            { name: "Movilidad Escapular y Lumbar", desc: "Movimientos suaves de flexión, extensión y círculos de hombros." },
-                            { name: "Bicicleta Ligera", desc: "3 minutos progresivos." }
+                            { name: "Movilidad General", desc: "Círculos de brazos, flexión suave de tronco y movilidad de tobillos." },
+                            { name: "Cardio de Descarga", desc: "2 minutos de caminata en cinta o bicicleta." }
                         ],
                         exercises: [
-                            { block: "A1", name: "Peso muerto rumano con mancuernas", notes: "Mantener las pesas pegadas a tus piernas al bajar.", sets: "4 x 10-12", effort: "RPE 8", label: "Cadera Dominante" },
-                            { block: "A2", name: "Press militar con mancuernas (o Elevaciones)", notes: "Sentada con soporte lumbar completo.", sets: "3 x 12", effort: "RPE 8", label: "Empuje Vertical", isSuperset: true },
-                            { block: "B1", name: "Sentadilla Goblet (o Sillón de cuádriceps)", notes: "Usa un peso retador pero controlable.", sets: "4 x 12", effort: "RPE 8", label: "Rodilla Dominante" },
-                            { block: "B2", name: "Remo en polea baja (o Remo en banco)", notes: "Focalizar la fuerza en los codos.", sets: "4 x 10-12", effort: "RPE 8", label: "Tracción Horizontal", isSuperset: true },
-                            { block: "C1", name: "Curl de bíceps + Fondos en banco", notes: "Realizados consecutivamente para maximizar el estímulo local.", sets: "3 x 12-15 c/u", effort: "Al fallo técnico", label: "Brazos (Superset)", isSuperset: false },
-                            { block: "C2", name: "Farmer's Walk (Paseo de Granjero)", notes: "Kettlebells pesadas a los lados. Caminar erguida y estable.", sets: "3 x 30-40 metros", effort: "Core Activo", label: "Estabilización", isSuperset: false }
+                            { block: "A1", name: "Peso Muerto Rumano con Mancuernas", notes: "Enfoque 100% en estirar isquios sin esfuerzo lumbar.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Isquios", tagType: "del" },
+                            { block: "A2", name: "Press Militar con Mancuernas", notes: "Subida fluida y sin impulso.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Hombro", isSuperset: true, tagType: "del" },
+                            { block: "B1", name: "Sentadilla Goblet Ligera", notes: "Profundidad natural relajada.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Pierna", tagType: "del" },
+                            { block: "B2", name: "Remo en Polea Baja", notes: "Retracción escapular suave.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Espalda", isSuperset: true, tagType: "del" },
+                            { block: "C1", name: "Curl Bíceps + Fondos Banco", notes: "Movimiento articulado continuo sin fallo.", sets: "2 x 10 c/u", effort: "RPE 5-6", label: "Brazos Suave", tagType: "del" },
+                            { block: "C2", name: "Farmer's Walk Moderado", notes: "Carga liviana de paseo activo.", sets: "2 x 30 metros", effort: "Postura Activa", label: "Grip Suave", isSuperset: false, tagType: "del" }
                         ],
                         finisher: {
-                            title: "Descompresión y Postura",
-                            desc: "Cuelgue pasivo y estiramiento profundo de bíceps y antebrazos.",
-                            duration: "5 min"
+                            title: "Vuelta a la Calma Descarga",
+                            desc: "Respiraciones diafragmáticas y estiramientos pasivos suaves.",
+                            duration: "5 Minutos"
                         }
                     }
                 }
             },
-            3: { // Fase 3
+            3: { // Fase B (Semanas 13, 14, 15) - Sobrecarga Accesoria
+                badge: "FASE B: SOBRECARGA ACCESORIA (S13-S15)",
+                badgeColor: "bg-orange-500/20 text-orange-400 border-orange-500/30",
                 strategy: {
-                    title: "Fase 3: Intensificación Estructurada (Semanas 5 y 6)",
-                    desc: "Aumentar la tensión mecánica bajando ligeramente las repeticiones y aplicando 'tempos' o pausas activas. Gran quema calórica sin necesidad de añadir impacto.",
-                    rpe: "RPE 8-9 (Carga moderadamente alta con control estricto)"
+                    title: "Fase B: Sobrecarga Progresiva Accesoria (Semanas 13, 14 y 15)",
+                    desc: "Aplicación de sobrecarga progresiva agregando EXACTAMENTE +1 SERIE por cada ejercicio accesorio a partir de la Semana 13. Los ejercicios multiarticulares principales se mantienen consolidados para proteger tendones.",
+                    intensity: "Intensidad: 72% – 80% 1RM",
+                    reps: "8 - 10 repeticiones",
+                    rpe: "RPE 7 - 8 (2 - 3 RIR)",
+                    volumeAdj: "+1 Serie extra en Ejercicios Accesorios/Core (4 Series)"
                 },
                 days: {
                     1: {
-                        title: "DÍA 1 – Cuerpo Completo A",
-                        subtitle: "Foco en contracciones lentas (tempo excéntrico de 3 segundos).",
+                        title: "DÍA 1 – Cuerpo Completo A (Sobrecarga S13-S15)",
+                        subtitle: "Incremento de densidad periférica sin saturar levantamientos principales.",
                         warmup: [
-                            { name: "Movilidad Cadera/Tobillo", desc: "Movilidad de tobillo contra pared y zancadas de movilidad profunda." },
-                            { name: "Bicicleta Fija", desc: "2-3 minutos con resistencia moderada." }
+                            { name: "Movilidad Articular y Cadera", desc: "Rotaciones amplias de cadera y activación de flexores." },
+                            { name: "Cardio Progresivo", desc: "3 minutos de bicicleta fija incrementando el ritmo." }
                         ],
                         exercises: [
-                            { block: "A1", name: "Sentadilla en Rack (o Prensa)", notes: "Aplicar TEMPO: Baja despacio en 3 segundos, sube normal.", sets: "4 x 8-10", effort: "Tempo 3-0-1-0", label: "Tensión Excéntrica" },
-                            { block: "A2", name: "Jalón dorsal (o Remo TRX)", notes: "Sostener 1 segundo la contracción abajo antes de subir.", sets: "4 x 10", effort: "Pausa isométrica", label: "Tracción", isSuperset: true },
-                            { block: "B1", name: "Hip thrust en máquina (o Camilla isquios)", notes: "Sostener 2 segundos arriba apretando fuerte los glúteos.", sets: "4 x 8-10", effort: "Pausa isométrica", label: "Glúteos" },
-                            { block: "B2", name: "Press de banca con mancuernas (o Smith)", notes: "Bajada súper controlada en 3 segundos.", sets: "4 x 8-10", effort: "Tempo 3-0-1-0", label: "Pecho", isSuperset: true },
-                            { block: "C1", name: "Plancha abdominal", notes: "Mantener apretado el abdomen con fuerza.", sets: "3 x 45\"", effort: "Isométrico", label: "Core" },
-                            { block: "C2", name: "Pallof Press con polea o banda", notes: "Rotación cero. Máximo control abdominal.", sets: "3 x 12-15", effort: "Antirrotación", label: "Core", isSuperset: true }
+                            { block: "A1", name: "Sentadilla en Rack o Hack Bascular", notes: "Mantener tonelaje consolidado. Alt: Prensa 45°.", sets: "3 x 8-10", effort: "72-80% 1RM (RPE 7-8)", label: "Rodilla Dominante", tagType: "core" },
+                            { block: "A2", name: "Jalón Dorsal en Polea Alta", notes: "Control biomecánico estricto.", sets: "3 x 8-10", effort: "72-80% 1RM (RPE 7-8)", label: "Tracción Vertical", isSuperset: true, tagType: "core" },
+                            { block: "B1", name: "Hip Thrust en Máquina o Barra", notes: "Tracción constante en glúteos.", sets: "3 x 8-10", effort: "72-80% 1RM (RPE 7-8)", label: "Cadera Dominante", tagType: "core" },
+                            { block: "B2", name: "Press de Banca Plano con Mancuernas", notes: "Apertura amplia respetando articulación del hombro.", sets: "3 x 8-10", effort: "72-80% 1RM (RPE 7-8)", label: "Empuje Horizontal", isSuperset: true, tagType: "core" },
+                            { block: "C1", name: "Plancha Abdominal con Peso (+1 Serie)", notes: "Sobrecarga accesoria: Se realiza 1 serie adicional.", sets: "4 x 35-45\"", effort: "RPE 8 (+1 Serie)", label: "Core +1 Serie", tagType: "sup" },
+                            { block: "C2", name: "Pallof Press en Polea/Banda (+1 Serie)", notes: "Sobrecarga accesoria: Se realiza 1 serie adicional.", sets: "4 x 10 p/l", effort: "RPE 8 (+1 Serie)", label: "Core +1 Serie", isSuperset: true, tagType: "sup" }
                         ],
                         finisher: {
-                            title: "Liberación Espinal",
-                            desc: "Estiramiento de la cobra y de psoas unilateral para liberar tensión lumbar.",
-                            duration: "5 min"
+                            title: "Descompresión y Drenaje Metabólico",
+                            desc: "Cuelgue pasivo en barra y estiramientos guiados para promover resíntesis de glucógeno.",
+                            duration: "5 Minutos"
                         }
                     },
                     2: {
-                        title: "DÍA 2 – Cuerpo Completo B",
-                        subtitle: "Tensión acumulada con tempos marcados y paseo del granjero extendido.",
+                        title: "DÍA 2 – Cuerpo Completo B (Sobrecarga S13-S15)",
+                        subtitle: "Estímulo hipertrófico periférico expandido mediante volumen accesorio.",
                         warmup: [
-                            { name: "Movilidad de Columna Completa", desc: "Gato-camello y rotaciones torácicas tumbada de lado." },
-                            { name: "Soga suave o Elíptica", desc: "3 minutos moderados." }
+                            { name: "Movilidad Columna y Espalda", desc: "Apertura pectoral, gato-camello y movilidad de hombros." },
+                            { name: "Cardio de Preparación", desc: "3 minutos de elíptica activa." }
                         ],
                         exercises: [
-                            { block: "A1", name: "Peso muerto rumano con mancuernas", notes: "Bajada controlada en 3 segundos para proteger lumbares.", sets: "4 x 10", effort: "Tempo 3-0-1-0", label: "Isquios / Glúteos" },
-                            { block: "A2", name: "Press militar con mancuernas (o Elevaciones)", notes: "Evitar balanceos del tronco.", sets: "3 x 8-10", effort: "RPE 8.5", label: "Hombro", isSuperset: true },
-                            { block: "B1", name: "Sentadilla Goblet (o Sillón de cuádriceps)", notes: "Foco en cuádriceps bajando controlado en 3 seg.", sets: "4 x 10", effort: "Tempo 3-0-1-0", label: "Rodilla Dominante" },
-                            { block: "B2", name: "Remo en polea baja", notes: "Mantener los hombros abajo y atrás.", sets: "4 x 10", effort: "RPE 8.5", label: "Espalda", isSuperset: true },
-                            { block: "C1", name: "Curl de bíceps + Fondos en banco", notes: "Súper set directo para brazos fuertes.", sets: "3 x 12 c/u", effort: "RPE 8-9", label: "Brazos" },
-                            { block: "C2", name: "Farmer's Walk con Kettlebells pesadas", notes: "Caminar erguida. Foco en la fuerza del agarre.", sets: "3 x 50 metros", effort: "Súper Core", label: "Estabilización", isSuperset: false }
+                            { block: "A1", name: "Peso Muerto Rumano con Mancuernas", notes: "Mantener 2 reps en recámara.", sets: "3 x 8-10", effort: "72-80% 1RM (RPE 7-8)", label: "Cadera Dominante", tagType: "core" },
+                            { block: "A2", name: "Press Militar con Mancuernas", notes: "Soporte dorsal completo.", sets: "3 x 8-10", effort: "72-80% 1RM (RPE 7-8)", label: "Empuje Vertical", isSuperset: true, tagType: "core" },
+                            { block: "B1", name: "Sentadilla Goblet con Mancuerna Pesada", notes: "Fuerza en talones y torso erguido.", sets: "3 x 8-10", effort: "72-80% 1RM (RPE 7-8)", label: "Rodilla Dominante", tagType: "core" },
+                            { block: "B2", name: "Remo en Polea Baja", notes: "Tracción firme hacia el abdomen.", sets: "3 x 8-10", effort: "72-80% 1RM (RPE 7-8)", label: "Tracción Horizontal", isSuperset: true, tagType: "core" },
+                            { block: "C1", name: "Curl Bíceps + Fondos Banco (+1 Serie)", notes: "Sobrecarga accesoria de brazos (+1 serie realizada).", sets: "4 x 10-12 c/u", effort: "RPE 8 (+1 Serie)", label: "Brazos +1 Serie", tagType: "sup" },
+                            { block: "C2", name: "Farmer's Walk Extendido (+1 Serie)", notes: "Sobrecarga accesoria de agarre (+1 serie realizada).", sets: "4 x 40 metros", effort: "RPE 8 (+1 Serie)", label: "Grip +1 Serie", isSuperset: false, tagType: "sup" }
                         ],
                         finisher: {
-                            title: "Vuelta a la calma",
-                            desc: "Cuelgue pasivo en barra y estiramientos suaves del tren inferior.",
-                            duration: "5 min"
+                            title: "Recuperación e Higiene Postural",
+                            desc: "Estiramiento de pectorales, flexores de cadera y descompresión intervertebral.",
+                            duration: "5 Minutos"
                         }
                     }
                 }
             },
-            4: { // Fase 4
+            4: { // Descarga Activa B (Semana 16)
+                badge: "DESCARGA ACTIVA B (SEMANA 16)",
+                badgeColor: "bg-blue-500/20 text-blue-400 border-blue-500/30",
                 strategy: {
-                    title: "Fase 4: Transformación y Densidad (Semanas 7 y 8)",
-                    desc: "Maximizar el gasto energético por minuto (EPOC) para acelerar la pérdida de grasa, manteniendo la masa muscular activa. Método superseries directas de alta densidad.",
-                    rpe: "RPE 9 (Máxima densidad con recuperación corta entre superseries)"
+                    title: "Microciclo de Descarga Activa B (Semana 16)",
+                    desc: "Último microciclo del Bloque 2. Reducción del 40-50% del volumen total de trabajo e intensidad al 60-65% 1RM (RPE 5-6). Garantiza la supercompensación sistémica y acondiciona a Florencia para el Bloque 3.",
+                    intensity: "Intensidad Reducida: 60% – 65% 1RM",
+                    reps: "8 - 10 repeticiones livianas",
+                    rpe: "RPE 5 - 6 (4 - 5 RIR)",
+                    volumeAdj: "Reducción 40−50% de series (2 Series por ejercicio)"
                 },
                 days: {
                     1: {
-                        title: "DÍA 1 – Cuerpo Completo A",
-                        subtitle: "Combinaciones de agonista-antagonista y altas repeticiones para quemar calorías.",
+                        title: "DÍA 1 – Cuerpo Completo A (Supercompensación S16)",
+                        subtitle: "Regeneración muscular final y restauración de fluido sinovial.",
                         warmup: [
-                            { name: "Movilidad Dinámica Veloz", desc: "Preparar las articulaciones rápido pero con seguridad." },
-                            { name: "Cardio Light", desc: "3 minutos de bicicleta o elíptica activa." }
+                            { name: "Movilidad Fluida", desc: "Movilidad pasiva/activa sin carga." },
+                            { name: "Cardio Regenerativo", desc: "2 minutos de bicicleta muy ligera." }
                         ],
                         exercises: [
-                            { block: "A1", name: "Sentadilla en Rack (o Prensa 45)", notes: "Sentadilla profunda y fluida sin pausas.", sets: "4 x 10", effort: "Alta Densidad", label: "Rodilla Dominante" },
-                            { block: "A2", name: "Sillón de extensiones de cuádriceps", notes: "Inmediatamente después de A1. Quema muscular localizada.", sets: "4 x 15", effort: "RPE 9", label: "Aislamiento Cuádriceps", isSuperset: true },
-                            { block: "B1", name: "Hip thrust en máquina", notes: "Estímulo de glúteos a tope.", sets: "4 x 10-12", effort: "Alta Densidad", label: "Glúteos" },
-                            { block: "B2", name: "Peso muerto rumano con mancuernas", notes: "Inmediatamente después de B1.", sets: "4 x 12", effort: "RPE 8.5", label: "Isquios/Glúteos", isSuperset: true },
-                            { block: "C1", name: "Jalón al pecho en dorsalera", notes: "Foco en espalda sin descanso excesivo.", sets: "3 x 10-12", effort: "Tracción", label: "Espalda" },
-                            { block: "C2", name: "Plancha abdominal", notes: "Inmediatamente después del jalón. Core súper firme.", sets: "3 x 1 min", effort: "Isométrico", label: "Core", isSuperset: true }
+                            { block: "A1", name: "Sentadilla en Rack o Prensa 45°", notes: "Carga liviana al 60% 1RM. Ritmo pausado.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Final", tagType: "del" },
+                            { block: "A2", name: "Jalón Dorsal en Polea Alta", notes: "Flujo libre de movimiento.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Final", isSuperset: true, tagType: "del" },
+                            { block: "B1", name: "Hip Thrust en Máquina", notes: "Activación suave y cómoda.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Final", tagType: "del" },
+                            { block: "B2", name: "Press Plano con Mancuernas", notes: "Apertura sin estresar pectorales.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Final", isSuperset: true, tagType: "del" },
+                            { block: "C1", name: "Plancha Abdominal Ligera", notes: "Sostener cómodamente.", sets: "2 x 25-30\"", effort: "RPE 5", label: "Core Regenerativo", tagType: "del" },
+                            { block: "C2", name: "Pallof Press con Banda Suave", notes: "Movimiento fluido.", sets: "2 x 8 p/l", effort: "RPE 5", label: "Core Regenerativo", isSuperset: true, tagType: "del" }
                         ],
                         finisher: {
-                            title: "Estiramiento Ligero",
-                            desc: "Estiramiento general del tren inferior y descompresión de discos vertebrales.",
-                            duration: "5 min"
+                            title: "Cuelgue Pasivo y Relax",
+                            desc: "Cuelgue relajado en barra y ejercicios de movilidad torácica.",
+                            duration: "5 Minutos"
                         }
                     },
                     2: {
-                        title: "DÍA 2 – Cuerpo Completo B",
-                        subtitle: "Bloque metabólico final. Menor descanso, más quema.",
+                        title: "DÍA 2 – Cuerpo Completo B (Supercompensación S16)",
+                        subtitle: "Cierre del Bloque 2 en estado de fresca disponibilidad neuromuscular.",
                         warmup: [
-                            { name: "Movilidad Articular Integral", desc: "Rotaciones amplias de articulaciones." },
-                            { name: "Cardio Progresivo", desc: "3 minutos de cardio moderado." }
+                            { name: "Movilidad Articular Completa", desc: "Movilidad suave articular." },
+                            { name: "Cardio Ligero", desc: "2 minutos de caminata suave." }
                         ],
                         exercises: [
-                            { block: "A1", name: "Press plano con mancuernas", notes: "Control total y empuje con fuerza.", sets: "4 x 10", effort: "Alta Densidad", label: "Empuje Horizontal" },
-                            { block: "A2", name: "Remo en polea baja (o Remo en banco)", notes: "Inmediatamente después de A1. Contracción dorsal.", sets: "4 x 10", effort: "RPE 9", label: "Tracción Horizontal", isSuperset: true },
-                            { block: "B1", name: "Press militar con mancuernas (o Elevaciones)", notes: "Prensa vertical controlada.", sets: "3 x 10", effort: "Hombros", label: "Empuje Vertical" },
-                            { block: "B2", name: "Remo TRX o Jalón con agarre supino", notes: "Inmediatamente después de B1.", sets: "4 x 10-12", effort: "RPE 8.5", label: "Tracción Vertical", isSuperset: true },
-                            { block: "C1", name: "Curl de bíceps con mancuernas", notes: "Súper set de brazos final.", sets: "3 x 15", effort: "Brazos", label: "Brazos" },
-                            { block: "C2", name: "Farmer's Walk con Kettlebells", notes: "Inmediatamente después de C1. Postura y cardio.", sets: "3 x 60 metros", effort: "Metabólico", label: "Finisher", isSuperset: true }
+                            { block: "A1", name: "Peso Muerto Rumano con Mancuernas", notes: "Carga mínima enfocada en flexibilidad de isquios.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Final", tagType: "del" },
+                            { block: "A2", name: "Press Militar con Mancuernas", notes: "Prensa articular suave.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Final", isSuperset: true, tagType: "del" },
+                            { block: "B1", name: "Sentadilla Goblet Ligera", notes: "Flexión fluida de rodillas.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Final", tagType: "del" },
+                            { block: "B2", name: "Remo en Polea Baja", notes: "Tracción fluida.", sets: "2 x 8-10", effort: "RPE 5-6 (4 RIR)", label: "Descarga Final", isSuperset: true, tagType: "del" },
+                            { block: "C1", name: "Curl Bíceps + Fondos Banco", notes: "Dos series livianas de conservación.", sets: "2 x 10 c/u", effort: "RPE 5-6", label: "Descarga Final", tagType: "del" },
+                            { block: "C2", name: "Farmer's Walk Liviano", notes: "Paseo ágil erguida.", sets: "2 x 30 metros", effort: "RPE 5", label: "Descarga Final", isSuperset: false, tagType: "del" }
                         ],
                         finisher: {
-                            title: "Finisher Metabólico Opcional (Bajo Estrés)",
-                            desc: "5 minutos de pedaleo alegre y continuo en bicicleta fija para cerrar la sesión de forma positiva y promover la recuperación activa de lactato.",
-                            duration: "5 min"
+                            title: "Cierre de Bloque 2 - Evaluación",
+                            desc: "5 minutos de pedaleo alegre y continuo en bicicleta fija para cerrar la sesión y consolidar adaptaciones.",
+                            duration: "5 Minutos"
                         }
                     }
                 }
             }
         };
 
-        // Renderizar la información según fase y día activo
+        // Renderizar la información según la Fase y el Día activo
         function renderRoutine() {
             const currentPhaseData = routineData[activePhase];
             const currentDayData = currentPhaseData.days[activeDay];
 
-            // 1. Actualizar cuadro de estrategia
+            // 1. Actualizar Badge y Estrategia de Fase
+            const phaseBadge = document.getElementById('phase-badge');
+            phaseBadge.innerText = currentPhaseData.badge;
+            phaseBadge.className = `text-[10px] font-bold px-2 py-0.5 rounded border ${currentPhaseData.badgeColor}`;
+
             document.getElementById('phase-strategy-title').innerText = currentPhaseData.strategy.title;
             document.getElementById('phase-strategy-desc').innerText = currentPhaseData.strategy.desc;
+            document.getElementById('phase-intensity-tag').innerText = currentPhaseData.strategy.intensity;
+            document.getElementById('phase-reps').innerText = currentPhaseData.strategy.reps;
             document.getElementById('phase-rpe').innerText = currentPhaseData.strategy.rpe;
+            document.getElementById('phase-volume-adj').innerText = currentPhaseData.strategy.volumeAdj;
 
-            // 2. Actualizar calentamiento
+            // 2. Actualizar Calentamiento Específico
             const warmupContainer = document.getElementById('warmup-container');
             warmupContainer.innerHTML = '';
             currentDayData.warmup.forEach((item, index) => {
                 warmupContainer.innerHTML += `
-                    <div class="card-bg p-3 rounded border-l-2 border-blue-500">
-                        <p class="text-xs font-bold text-gold mb-1">0${index + 1} ${item.name}</p>
-                        <p class="text-[10px] text-gray-400">${item.desc}</p>
+                    <div class="card-bg p-3.5 rounded-xl border-l-2 border-blue-500 flex items-start gap-3">
+                        <span class="text-blue-400 font-black text-sm">0${index + 1}</span>
+                        <div>
+                            <p class="text-xs font-bold text-white mb-0.5">${item.name}</p>
+                            <p class="text-[10px] text-zinc-400">${item.desc}</p>
+                        </div>
                     </div>
                 `;
             });
 
-            // 3. Actualizar títulos de día
+            // 3. Actualizar Títulos de Día
             document.getElementById('day-title').innerText = currentDayData.title;
             document.getElementById('day-subtitle').innerText = currentDayData.subtitle;
 
-            // 4. Actualizar tabla de ejercicios
+            // 4. Actualizar Tabla de Ejercicios
             const exercisesBody = document.getElementById('exercises-body');
             exercisesBody.innerHTML = '';
             
             currentDayData.exercises.forEach((ex) => {
-                const borderClass = ex.isSuperset ? "border-b border-zinc-900" : "";
+                let tagMarkup = '';
+                if(ex.tagType === 'core') {
+                    tagMarkup = `<span class="tag-core">${ex.label}</span>`;
+                } else if(ex.tagType === 'sup') {
+                    tagMarkup = `<span class="tag-superset">${ex.label}</span>`;
+                } else if(ex.tagType === 'del') {
+                    tagMarkup = `<span class="tag-deload">${ex.label}</span>`;
+                }
+
                 exercisesBody.innerHTML += `
-                    <tr class="hover:bg-zinc-950/40 transition-colors">
-                        <td class="font-bold text-gold text-center align-middle">${ex.block}</td>
-                        <td>
-                            <div class="flex items-center gap-2">
-                                <input type="checkbox" id="check-${ex.block}" class="checkbox-custom accent-yellow-400 rounded h-4 w-4 bg-zinc-900 border-zinc-700">
+                    <tr class="hover:bg-zinc-900/40 transition-colors">
+                        <td class="font-bold text-gold text-center align-middle text-sm">${ex.block}</td>
+                        <td class="py-3">
+                            <div class="flex items-center gap-2.5">
+                                <input type="checkbox" id="check-${ex.block}" class="checkbox-custom accent-yellow-400 rounded h-4 w-4 bg-zinc-900 border-zinc-700 cursor-pointer">
                                 <label for="check-${ex.block}" class="exercise-name block text-xs md:text-sm cursor-pointer select-none">${ex.name}</label>
                             </div>
-                            <span class="text-[9px] text-zinc-500 block ml-6 mt-0.5">${ex.notes}</span>
+                            <span class="text-[10px] text-zinc-400 block ml-6 mt-1">${ex.notes}</span>
                         </td>
                         <td class="align-middle">
-                            <span class="font-semibold text-xs text-zinc-300 block">${ex.sets}</span>
+                            <span class="font-bold text-xs text-zinc-200 block">${ex.sets}</span>
                         </td>
                         <td class="align-middle">
-                            <span class="tag-core">${ex.effort}</span>
+                            <span class="text-[11px] font-semibold text-gold bg-yellow-500/10 px-2 py-0.5 rounded border border-yellow-500/20 inline-block">${ex.effort}</span>
                         </td>
                         <td class="align-middle">
                             <div class="flex flex-col gap-1 items-start">
-                                <span class="tag-superset">${ex.label}</span>
-                                ${ex.isSuperset ? '<span class="text-[9px] text-yellow-500 font-bold block uppercase tracking-wider">SUPERSET - Sin descanso</span>' : ''}
+                                ${tagMarkup}
+                                ${ex.isSuperset ? '<span class="text-[9px] text-yellow-500 font-bold block uppercase tracking-wider">⚡ SUPERSET - Sin descanso entre A1-A2/B1-B2</span>' : ''}
                             </div>
                         </td>
                     </tr>
                 `;
             });
 
-            // 5. Actualizar Finisher
+            // 5. Actualizar Finisher / Vuelta a la Calma
             document.getElementById('finisher-title').innerText = currentDayData.finisher.title;
             document.getElementById('finisher-desc').innerText = currentDayData.finisher.desc;
             document.getElementById('finisher-duration').innerText = currentDayData.finisher.duration;
         }
 
-        // Manejadores de eventos de fase
+        // Cambiar de Fase / Etapa
         function changePhase(phaseNum) {
-            // Desactivar todos los botones de fase
             for(let i = 1; i <= 4; i++) {
                 const btn = document.getElementById(`btn-phase-${i}`);
-                btn.className = "tab-inactive py-3 px-2 border-b-2 text-xs font-bold rounded-t-md transition-all text-center";
+                btn.className = "tab-inactive py-3 px-2 border-b-2 text-xs font-bold rounded-t-lg transition-all text-center flex flex-col items-center justify-center";
             }
-            // Activar actual
+            
             const activeBtn = document.getElementById(`btn-phase-${phaseNum}`);
-            activeBtn.className = "tab-active py-3 px-2 border-b-2 text-xs font-bold rounded-t-md transition-all text-center";
+            activeBtn.className = "tab-active py-3 px-2 border-b-2 text-xs font-bold rounded-t-lg transition-all text-center flex flex-col items-center justify-center";
 
             activePhase = phaseNum;
             renderRoutine();
         }
 
-        // Manejadores de eventos de día
+        // Cambiar de Día de Entrenamiento
         function changeDay(dayNum) {
             const btn1 = document.getElementById('btn-day-1');
             const btn2 = document.getElementById('btn-day-2');
 
             if(dayNum === 1) {
-                btn1.className = "day-active px-3 py-1 text-xs rounded transition-all";
-                btn2.className = "day-inactive px-3 py-1 text-xs rounded transition-all";
+                btn1.className = "day-active px-4 py-1.5 text-xs rounded-lg transition-all flex items-center gap-1.5";
+                btn2.className = "day-inactive px-4 py-1.5 text-xs rounded-lg transition-all flex items-center gap-1.5";
             } else {
-                btn1.className = "day-inactive px-3 py-1 text-xs rounded transition-all";
-                btn2.className = "day-active px-3 py-1 text-xs rounded transition-all";
+                btn1.className = "day-inactive px-4 py-1.5 text-xs rounded-lg transition-all flex items-center gap-1.5";
+                btn2.className = "day-active px-4 py-1.5 text-xs rounded-lg transition-all flex items-center gap-1.5";
             }
 
             activeDay = dayNum;
             renderRoutine();
         }
 
-        // Carga inicial
+        // Mostrar / Ocultar Panel Científico
+        function toggleSciencePanel() {
+            const sciencePanel = document.getElementById('science-panel');
+            const toggleBtn = document.getElementById('science-toggle-btn');
+            
+            if(sciencePanel.classList.contains('hidden')) {
+                sciencePanel.classList.remove('hidden');
+                toggleBtn.innerText = "Ocultar Detalles Científicos ▲";
+            } else {
+                sciencePanel.classList.add('hidden');
+                toggleBtn.innerText = "Ver Detalles Científicos ▼";
+            }
+        }
+
+        // Carga inicial al cargar la ventana
         window.onload = function() {
             renderRoutine();
         };
